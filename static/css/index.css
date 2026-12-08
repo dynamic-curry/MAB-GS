@@ -52,12 +52,6 @@ body {
   background: #04151a;
 }
 
-.video-card video.rs-video {
-  aspect-ratio: 1162 / 870;
-  object-fit: contain;
-  background: #fff;
-}
-
 .video-caption {
   padding: 0.7rem 0.85rem 0.85rem;
   color: #e2e8f0;
