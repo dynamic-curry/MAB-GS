@@ -30,15 +30,8 @@ body {
 .video-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
   gap: 1rem;
-}
-
-.video-grid.video-grid-two {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.dataset-videos {
-  margin-top: 2rem;
 }
 
 .video-card {
@@ -55,7 +48,6 @@ body {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 2;
   object-fit: contain;
   background: #04151a;
 }
@@ -73,8 +65,7 @@ body {
 }
 
 @media screen and (max-width: 768px) {
-  .video-grid,
-  .video-grid.video-grid-two {
+  .video-grid {
     grid-template-columns: 1fr;
   }
 }
