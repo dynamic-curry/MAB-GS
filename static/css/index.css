@@ -1,0 +1,378 @@
+body {
+  font-family: 'Noto Sans', sans-serif;
+}
+
+
+.footer .icon-link {
+    font-size: 25px;
+    color: #000;
+}
+
+.link-block a {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.dnerf {
+  font-variant: small-caps;
+}
+
+
+.teaser .hero-body {
+  padding-top: 0;
+  padding-bottom: 3rem;
+}
+
+.teaser {
+  font-family: 'Google Sans', sans-serif;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.video-card {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #04151a;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+}
+
+.video-card video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: #04151a;
+}
+
+.video-caption {
+  padding: 0.7rem 0.85rem 0.85rem;
+  color: #e2e8f0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.video-summary {
+  margin-top: 1.5rem;
+  line-height: 1.5;
+}
+
+@media screen and (max-width: 768px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.publication-title {
+}
+
+.publication-banner {
+  max-height: parent;
+
+}
+
+.publication-banner video {
+  position: relative;
+  left: auto;
+  top: auto;
+  transform: none;
+  object-fit: fit;
+}
+
+.publication-header .hero-body {
+}
+
+.publication-title {
+    font-family: 'Google Sans', sans-serif;
+}
+
+.publication-authors {
+    font-family: 'Google Sans', sans-serif;
+}
+
+.publication-venue {
+    color: #555;
+    width: fit-content;
+    font-weight: bold;
+}
+
+.publication-awards {
+    color: #ff3860;
+    width: fit-content;
+    font-weight: bolder;
+}
+
+.publication-authors {
+}
+
+.publication-authors a {
+   color: hsl(204, 86%, 53%) !important;
+}
+
+.publication-authors a:hover {
+    text-decoration: underline;
+}
+
+.author-block {
+  display: inline-block;
+}
+
+.publication-banner img {
+}
+
+.publication-authors {
+  /*color: #4286f4;*/
+}
+
+.publication-video {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%;
+
+    overflow: hidden;
+    border-radius: 10px !important;
+}
+
+.publication-video iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.publication-body img {
+}
+
+.results-carousel {
+  overflow: hidden;
+}
+
+.results-carousel .item {
+  margin: 5px;
+  overflow: hidden;
+  border: 1px solid #bbb;
+  border-radius: 10px;
+  padding: 0;
+  font-size: 0;
+}
+
+.results-carousel video {
+  margin: 0;
+}
+
+
+.interpolation-panel {
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.interpolation-panel .interpolation-image {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.interpolation-video-column {
+}
+
+.interpolation-panel .slider {
+  margin: 0 !important;
+}
+
+.interpolation-panel .slider {
+  margin: 0 !important;
+}
+
+#interpolation-image-wrapper {
+  width: 100%;
+}
+#interpolation-image-wrapper img {
+  border-radius: 5px;
+}
+
+/* Method and results sections, following the supplied WaterClear-GS reference. */
+.research-section {
+  --research-accent: #0f766e;
+  --research-ink: #334155;
+  --research-line: #e2e8f0;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.research-section .section-title {
+  display: inline-block;
+  font-family: 'Castoro', Georgia, serif;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+}
+
+.research-section .section-title::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin: 0.55rem auto 0;
+  border-radius: 99px;
+  background: var(--research-accent);
+}
+
+.research-section p {
+  color: var(--research-ink);
+  line-height: 1.75;
+}
+
+.research-section .figure-card {
+  padding: 0.85rem;
+  background: #fff;
+  border: 1px solid var(--research-line);
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.06);
+}
+
+.research-figure {
+  margin: 0;
+}
+
+.research-figure-link {
+  display: block;
+  border-radius: 10px;
+  cursor: zoom-in;
+}
+
+.research-figure-link:focus-visible {
+  outline: 3px solid #0f766e;
+  outline-offset: 4px;
+}
+
+.research-figure-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.research-figure-link:hover {
+  box-shadow: 0 0 0 3px #ccfbf1;
+}
+
+.research-section .figure-caption {
+  margin: 0.85rem 0.35rem 0.2rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #475569;
+}
+
+.research-section .method-details {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.research-section .method-details .title {
+  color: #115e59;
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+}
+
+.research-section .dataset-result + .dataset-result {
+  margin-top: 2.5rem;
+}
+
+.research-section .results-table-wrapper {
+  overflow-x: auto;
+}
+
+.research-section .results-table {
+  margin-bottom: 0;
+  color: var(--research-ink);
+}
+
+.results-table caption {
+  padding: 0.5rem 0.75rem 1rem;
+  font-size: 1rem;
+  text-align: left;
+  color: #475569;
+}
+
+.research-section .results-table th,
+.research-section .results-table td {
+  padding: 1rem 0.75rem;
+  vertical-align: middle;
+  border-color: var(--research-line);
+}
+
+.research-section .results-table thead th {
+  background: #f0fdfa;
+  color: #115e59;
+}
+
+.research-section .results-table td strong {
+  font-variant-numeric: tabular-nums;
+  color: #0f766e;
+}
+
+.research-lightbox {
+  position: fixed;
+  inset: 0;
+  width: min(96vw, 1600px);
+  max-width: 96vw;
+  max-height: 94vh;
+  margin: auto;
+  padding: 3.5rem 1rem 1rem;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.research-lightbox::backdrop {
+  background: rgba(15, 23, 42, 0.86);
+}
+
+.research-lightbox img {
+  display: block;
+  width: 100%;
+  max-height: calc(94vh - 4.5rem);
+  object-fit: contain;
+}
+
+.research-lightbox-close {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.85rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  color: #334155;
+  background: #f8fafc;
+  font: inherit;
+  cursor: pointer;
+}
+
+html:has(.research-lightbox[open]) {
+  overflow: hidden;
+}
+
+@media screen and (max-width: 768px) {
+  .research-section {
+    padding: 1.5rem 1rem;
+  }
+
+  .research-section .figure-card {
+    padding: 0.5rem;
+    border-radius: 12px;
+  }
+
+  .research-section .results-table th,
+  .research-section .results-table td {
+    padding: 0.75rem 0.5rem;
+  }
+}
