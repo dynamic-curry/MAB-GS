@@ -33,6 +33,14 @@ body {
   gap: 1rem;
 }
 
+.video-grid.video-grid-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dataset-videos {
+  margin-top: 2rem;
+}
+
 .video-card {
   min-width: 0;
   margin: 0;
@@ -65,7 +73,8 @@ body {
 }
 
 @media screen and (max-width: 768px) {
-  .video-grid {
+  .video-grid,
+  .video-grid.video-grid-two {
     grid-template-columns: 1fr;
   }
 }
