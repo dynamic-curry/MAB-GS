@@ -77,7 +77,7 @@ body {
 #rs-reef-video {
   aspect-ratio: 1162 / 870;
   object-fit: contain;
-  background: #fff;
+  background: #000;
 }
 
 .video-caption {
