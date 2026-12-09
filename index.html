@@ -233,18 +233,28 @@
             framework. Specifically, to achieve effective medium parameter estimation, a Spatially Adaptive
             Mixture-of-Experts (SA-MoE) module is proposed, which uses purely geometric features for
             multi-expert routing to predict bounded local residuals over global medium parameters, stably
-            modeling spatially varying underwater degradation under load-balancing regularization. To
-            mitigate geometric blurring along object boundaries, a Boundary-Guided Densification (BGD)
+            modeling spatially varying underwater degradation under load-balancing regularization.
+          </p>
+          <p>
+            To mitigate geometric blurring along object boundaries, a Boundary-Guided Densification (BGD)
             module is developed to fuse Segment Anything Model 2 (SAM2) contours with Laplacian responses
             into a 2D boundary prior. By back-projecting this prior onto 3D Gaussians, BGD guides adaptive
             primitive splitting and scale refinement, effectively suppressing cross-boundary blurring.
+          </p>
+          <p>
             Furthermore, we incorporate multi-term regularization and a progressive multi-stage training
-            strategy to stabilize joint optimization and improve convergence. Extensive experiments on
-            both public and self-collected datasets demonstrate that MAB-GS outperforms state-of-the-art
-            methods, reaching a PSNR of 28.515 dB on SeaThru-NeRF and 31.160 dB on the R-S dataset. These
-            results demonstrate the effectiveness of MAB-GS in jointly mitigating spatially heterogeneous
+            strategy to stabilize joint optimization and improve convergence.
+          </p>
+          <p>
+            Extensive experiments on both public and self-collected datasets demonstrate that MAB-GS
+            outperforms state-of-the-art methods, reaching a PSNR of 28.515&nbsp;dB on SeaThru-NeRF and
+            31.160&nbsp;dB on the R-S dataset.
+          </p>
+          <p>
+            These results demonstrate the effectiveness of MAB-GS in jointly mitigating spatially heterogeneous
             optical degradation and preserving fine geometric structures for high-fidelity underwater
-            3D reconstruction.
+            3D reconstruction. The code will be available at
+            <a href="https://dynamic-curry.github.io/MAB-GS/">https://dynamic-curry.github.io/MAB-GS/</a>.
           </p>
         </div>
       </div>
