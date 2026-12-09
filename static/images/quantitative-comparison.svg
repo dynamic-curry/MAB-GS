@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1098" height="398" viewBox="0 0 1098 398" role="img" aria-labelledby="title description">
+<title id="title">Quantitative comparison across four benchmark datasets</title>
+<desc id="description">PSNR, SSIM and LPIPS on SeaThru-NeRF, U-IW, S-U and R-S, averaged over all scenes. Best results are bold; second-best results are underlined. Ties use PSNR as the secondary criterion.</desc>
+<metadata>{&quot;SeaThru-NeRF [6]&quot;: [&quot;27.394&quot;, &quot;0.860&quot;, &quot;0.215&quot;, &quot;18.942&quot;, &quot;0.644&quot;, &quot;0.383&quot;, &quot;24.436&quot;, &quot;0.805&quot;, &quot;0.293&quot;, &quot;28.023&quot;, &quot;0.829&quot;, &quot;0.291&quot;], &quot;3DGS [7]&quot;: [&quot;26.322&quot;, &quot;0.879&quot;, &quot;0.180&quot;, &quot;27.361&quot;, &quot;0.894&quot;, &quot;0.158&quot;, &quot;29.274&quot;, &quot;0.881&quot;, &quot;0.233&quot;, &quot;30.107&quot;, &quot;0.854&quot;, &quot;0.261&quot;], &quot;Splatfacto-Wild [42]&quot;: [&quot;25.989&quot;, &quot;0.867&quot;, &quot;0.198&quot;, &quot;25.159&quot;, &quot;0.847&quot;, &quot;0.209&quot;, &quot;25.786&quot;, &quot;0.853&quot;, &quot;0.260&quot;, &quot;27.520&quot;, &quot;0.837&quot;, &quot;0.310&quot;], &quot;SeaSplat [9]&quot;: [&quot;27.244&quot;, &quot;0.886&quot;, &quot;0.174&quot;, &quot;27.023&quot;, &quot;0.889&quot;, &quot;0.159&quot;, &quot;28.566&quot;, &quot;0.861&quot;, &quot;0.253&quot;, &quot;29.108&quot;, &quot;0.845&quot;, &quot;0.267&quot;], &quot;UW-GS [17]&quot;: [&quot;27.153&quot;, &quot;0.883&quot;, &quot;0.182&quot;, &quot;27.323&quot;, &quot;0.903&quot;, &quot;0.179&quot;, &quot;29.531&quot;, &quot;0.872&quot;, &quot;0.232&quot;, &quot;30.125&quot;, &quot;0.857&quot;, &quot;0.279&quot;], &quot;RecGS [44]&quot;: [&quot;25.896&quot;, &quot;0.873&quot;, &quot;0.184&quot;, &quot;22.186&quot;, &quot;0.838&quot;, &quot;0.180&quot;, &quot;24.620&quot;, &quot;0.825&quot;, &quot;0.259&quot;, &quot;28.463&quot;, &quot;0.837&quot;, &quot;0.263&quot;], &quot;Water-Splatting [8]&quot;: [&quot;27.543&quot;, &quot;0.880&quot;, &quot;0.189&quot;, &quot;25.673&quot;, &quot;0.882&quot;, &quot;0.167&quot;, &quot;29.973&quot;, &quot;0.878&quot;, &quot;0.235&quot;, &quot;29.517&quot;, &quot;0.840&quot;, &quot;0.279&quot;], &quot;3D-UIR [10]&quot;: [&quot;28.140&quot;, &quot;0.891&quot;, &quot;0.181&quot;, &quot;28.702&quot;, &quot;0.915&quot;, &quot;0.147&quot;, &quot;30.840&quot;, &quot;0.881&quot;, &quot;0.204&quot;, &quot;30.713&quot;, &quot;0.861&quot;, &quot;0.270&quot;], &quot;Ours&quot;: [&quot;28.515&quot;, &quot;0.899&quot;, &quot;0.179&quot;, &quot;29.235&quot;, &quot;0.919&quot;, &quot;0.134&quot;, &quot;31.364&quot;, &quot;0.895&quot;, &quot;0.186&quot;, &quot;31.160&quot;, &quot;0.869&quot;, &quot;0.249&quot;]}</metadata>
+<rect width="1098" height="398" fill="white"/>
+<g fill="#000" font-family="Times New Roman, Times, serif" font-size="17">
+<text x="549.00" y="19" text-anchor="middle" font-size="17">TABLE II</text>
+<text x="549.00" y="39" text-anchor="middle" font-size="15.5" font-variant="small-caps">Quantitative Comparison Across Four Benchmark Datasets (Averaged Over All Scenes). The Best and Second-Best Results in</text>
+<text x="549.00" y="57" text-anchor="middle" font-size="15.5" font-variant="small-caps">Each Metric Are Highlighted in Bold and Underlined, Respectively. For Tied Displayed Values, PSNR Is Used as the Secondary</text>
+<text x="549.00" y="75" text-anchor="middle" font-size="15.5" font-variant="small-caps">Criterion. Arrows Indicate Whether Higher (↑) or Lower (↓) Values Are Better.</text>
+<line x1="13.00" y1="100" x2="1080.00" y2="100" stroke="#000" stroke-width="1.7"/>
+<text x="21.00" y="133" text-anchor="start" font-size="17">Method</text>
+<text x="296.00" y="123" text-anchor="middle" font-size="17">SeaThru-NeRF</text>
+<line x1="186.00" y1="134" x2="406.00" y2="134" stroke="#000" stroke-width="0.7"/>
+<text x="221.33" y="157" text-anchor="middle" font-size="17">PSNR ↑</text>
+<text x="296.00" y="157" text-anchor="middle" font-size="17">SSIM ↑</text>
+<text x="370.67" y="157" text-anchor="middle" font-size="17">LPIPS ↓</text>
+<text x="520.00" y="123" text-anchor="middle" font-size="17">U-IW</text>
+<line x1="410.00" y1="134" x2="630.00" y2="134" stroke="#000" stroke-width="0.7"/>
+<text x="445.33" y="157" text-anchor="middle" font-size="17">PSNR ↑</text>
+<text x="520.00" y="157" text-anchor="middle" font-size="17">SSIM ↑</text>
+<text x="594.67" y="157" text-anchor="middle" font-size="17">LPIPS ↓</text>
+<text x="744.00" y="123" text-anchor="middle" font-size="17">S-U</text>
+<line x1="634.00" y1="134" x2="854.00" y2="134" stroke="#000" stroke-width="0.7"/>
+<text x="669.33" y="157" text-anchor="middle" font-size="17">PSNR ↑</text>
+<text x="744.00" y="157" text-anchor="middle" font-size="17">SSIM ↑</text>
+<text x="818.67" y="157" text-anchor="middle" font-size="17">LPIPS ↓</text>
+<text x="968.00" y="123" text-anchor="middle" font-size="17">R-S</text>
+<line x1="858.00" y1="134" x2="1078.00" y2="134" stroke="#000" stroke-width="0.7"/>
+<text x="893.33" y="157" text-anchor="middle" font-size="17">PSNR ↑</text>
+<text x="968.00" y="157" text-anchor="middle" font-size="17">SSIM ↑</text>
+<text x="1042.67" y="157" text-anchor="middle" font-size="17">LPIPS ↓</text>
+<line x1="13.00" y1="167" x2="1080.00" y2="167" stroke="#000" stroke-width="0.9"/>
+<text x="21.00" y="188" text-anchor="start" font-size="17">SeaThru-NeRF [6]</text>
+<text x="221.33" y="188" text-anchor="middle" font-size="17">27.394</text>
+<text x="296.00" y="188" text-anchor="middle" font-size="17">0.860</text>
+<text x="370.67" y="188" text-anchor="middle" font-size="17">0.215</text>
+<text x="445.33" y="188" text-anchor="middle" font-size="17">18.942</text>
+<text x="520.00" y="188" text-anchor="middle" font-size="17">0.644</text>
+<text x="594.67" y="188" text-anchor="middle" font-size="17">0.383</text>
+<text x="669.33" y="188" text-anchor="middle" font-size="17">24.436</text>
+<text x="744.00" y="188" text-anchor="middle" font-size="17">0.805</text>
+<text x="818.67" y="188" text-anchor="middle" font-size="17">0.293</text>
+<text x="893.33" y="188" text-anchor="middle" font-size="17">28.023</text>
+<text x="968.00" y="188" text-anchor="middle" font-size="17">0.829</text>
+<text x="1042.67" y="188" text-anchor="middle" font-size="17">0.291</text>
+<text x="21.00" y="210" text-anchor="start" font-size="17">3DGS [7]</text>
+<text x="221.33" y="210" text-anchor="middle" font-size="17">26.322</text>
+<text x="296.00" y="210" text-anchor="middle" font-size="17">0.879</text>
+<text x="370.67" y="210" text-anchor="middle" font-size="17">0.180</text>
+<text x="445.33" y="210" text-anchor="middle" font-size="17">27.361</text>
+<text x="520.00" y="210" text-anchor="middle" font-size="17">0.894</text>
+<text x="594.67" y="210" text-anchor="middle" font-size="17">0.158</text>
+<text x="669.33" y="210" text-anchor="middle" font-size="17">29.274</text>
+<text x="744.00" y="210" text-anchor="middle" font-size="17">0.881</text>
+<text x="818.67" y="210" text-anchor="middle" font-size="17">0.233</text>
+<text x="893.33" y="210" text-anchor="middle" font-size="17">30.107</text>
+<text x="968.00" y="210" text-anchor="middle" font-size="17">0.854</text>
+<text x="1042.67" y="210" text-anchor="middle" font-size="17" text-decoration="underline">0.261</text>
+<text x="21.00" y="232" text-anchor="start" font-size="17">Splatfacto-Wild [42]</text>
+<text x="221.33" y="232" text-anchor="middle" font-size="17">25.989</text>
+<text x="296.00" y="232" text-anchor="middle" font-size="17">0.867</text>
+<text x="370.67" y="232" text-anchor="middle" font-size="17">0.198</text>
+<text x="445.33" y="232" text-anchor="middle" font-size="17">25.159</text>
+<text x="520.00" y="232" text-anchor="middle" font-size="17">0.847</text>
+<text x="594.67" y="232" text-anchor="middle" font-size="17">0.209</text>
+<text x="669.33" y="232" text-anchor="middle" font-size="17">25.786</text>
+<text x="744.00" y="232" text-anchor="middle" font-size="17">0.853</text>
+<text x="818.67" y="232" text-anchor="middle" font-size="17">0.260</text>
+<text x="893.33" y="232" text-anchor="middle" font-size="17">27.520</text>
+<text x="968.00" y="232" text-anchor="middle" font-size="17">0.837</text>
+<text x="1042.67" y="232" text-anchor="middle" font-size="17">0.310</text>
+<text x="21.00" y="254" text-anchor="start" font-size="17">SeaSplat [9]</text>
+<text x="221.33" y="254" text-anchor="middle" font-size="17">27.244</text>
+<text x="296.00" y="254" text-anchor="middle" font-size="17">0.886</text>
+<text x="370.67" y="254" text-anchor="middle" font-size="17" font-weight="700">0.174</text>
+<text x="445.33" y="254" text-anchor="middle" font-size="17">27.023</text>
+<text x="520.00" y="254" text-anchor="middle" font-size="17">0.889</text>
+<text x="594.67" y="254" text-anchor="middle" font-size="17">0.159</text>
+<text x="669.33" y="254" text-anchor="middle" font-size="17">28.566</text>
+<text x="744.00" y="254" text-anchor="middle" font-size="17">0.861</text>
+<text x="818.67" y="254" text-anchor="middle" font-size="17">0.253</text>
+<text x="893.33" y="254" text-anchor="middle" font-size="17">29.108</text>
+<text x="968.00" y="254" text-anchor="middle" font-size="17">0.845</text>
+<text x="1042.67" y="254" text-anchor="middle" font-size="17">0.267</text>
+<text x="21.00" y="276" text-anchor="start" font-size="17">UW-GS [17]</text>
+<text x="221.33" y="276" text-anchor="middle" font-size="17">27.153</text>
+<text x="296.00" y="276" text-anchor="middle" font-size="17">0.883</text>
+<text x="370.67" y="276" text-anchor="middle" font-size="17">0.182</text>
+<text x="445.33" y="276" text-anchor="middle" font-size="17">27.323</text>
+<text x="520.00" y="276" text-anchor="middle" font-size="17">0.903</text>
+<text x="594.67" y="276" text-anchor="middle" font-size="17">0.179</text>
+<text x="669.33" y="276" text-anchor="middle" font-size="17">29.531</text>
+<text x="744.00" y="276" text-anchor="middle" font-size="17">0.872</text>
+<text x="818.67" y="276" text-anchor="middle" font-size="17">0.232</text>
+<text x="893.33" y="276" text-anchor="middle" font-size="17">30.125</text>
+<text x="968.00" y="276" text-anchor="middle" font-size="17">0.857</text>
+<text x="1042.67" y="276" text-anchor="middle" font-size="17">0.279</text>
+<text x="21.00" y="298" text-anchor="start" font-size="17">RecGS [44]</text>
+<text x="221.33" y="298" text-anchor="middle" font-size="17">25.896</text>
+<text x="296.00" y="298" text-anchor="middle" font-size="17">0.873</text>
+<text x="370.67" y="298" text-anchor="middle" font-size="17">0.184</text>
+<text x="445.33" y="298" text-anchor="middle" font-size="17">22.186</text>
+<text x="520.00" y="298" text-anchor="middle" font-size="17">0.838</text>
+<text x="594.67" y="298" text-anchor="middle" font-size="17">0.180</text>
+<text x="669.33" y="298" text-anchor="middle" font-size="17">24.620</text>
+<text x="744.00" y="298" text-anchor="middle" font-size="17">0.825</text>
+<text x="818.67" y="298" text-anchor="middle" font-size="17">0.259</text>
+<text x="893.33" y="298" text-anchor="middle" font-size="17">28.463</text>
+<text x="968.00" y="298" text-anchor="middle" font-size="17">0.837</text>
+<text x="1042.67" y="298" text-anchor="middle" font-size="17">0.263</text>
+<text x="21.00" y="320" text-anchor="start" font-size="17">Water-Splatting [8]</text>
+<text x="221.33" y="320" text-anchor="middle" font-size="17">27.543</text>
+<text x="296.00" y="320" text-anchor="middle" font-size="17">0.880</text>
+<text x="370.67" y="320" text-anchor="middle" font-size="17">0.189</text>
+<text x="445.33" y="320" text-anchor="middle" font-size="17">25.673</text>
+<text x="520.00" y="320" text-anchor="middle" font-size="17">0.882</text>
+<text x="594.67" y="320" text-anchor="middle" font-size="17">0.167</text>
+<text x="669.33" y="320" text-anchor="middle" font-size="17">29.973</text>
+<text x="744.00" y="320" text-anchor="middle" font-size="17">0.878</text>
+<text x="818.67" y="320" text-anchor="middle" font-size="17">0.235</text>
+<text x="893.33" y="320" text-anchor="middle" font-size="17">29.517</text>
+<text x="968.00" y="320" text-anchor="middle" font-size="17">0.840</text>
+<text x="1042.67" y="320" text-anchor="middle" font-size="17">0.279</text>
+<text x="21.00" y="342" text-anchor="start" font-size="17">3D-UIR [10]</text>
+<text x="221.33" y="342" text-anchor="middle" font-size="17" text-decoration="underline">28.140</text>
+<text x="296.00" y="342" text-anchor="middle" font-size="17" text-decoration="underline">0.891</text>
+<text x="370.67" y="342" text-anchor="middle" font-size="17">0.181</text>
+<text x="445.33" y="342" text-anchor="middle" font-size="17" text-decoration="underline">28.702</text>
+<text x="520.00" y="342" text-anchor="middle" font-size="17" text-decoration="underline">0.915</text>
+<text x="594.67" y="342" text-anchor="middle" font-size="17" text-decoration="underline">0.147</text>
+<text x="669.33" y="342" text-anchor="middle" font-size="17" text-decoration="underline">30.840</text>
+<text x="744.00" y="342" text-anchor="middle" font-size="17" text-decoration="underline">0.881</text>
+<text x="818.67" y="342" text-anchor="middle" font-size="17" text-decoration="underline">0.204</text>
+<text x="893.33" y="342" text-anchor="middle" font-size="17" text-decoration="underline">30.713</text>
+<text x="968.00" y="342" text-anchor="middle" font-size="17" text-decoration="underline">0.861</text>
+<text x="1042.67" y="342" text-anchor="middle" font-size="17">0.270</text>
+<text x="21.00" y="375" text-anchor="start" font-size="17" font-weight="700">Ours</text>
+<text x="221.33" y="375" text-anchor="middle" font-size="17" font-weight="700">28.515</text>
+<text x="296.00" y="375" text-anchor="middle" font-size="17" font-weight="700">0.899</text>
+<text x="370.67" y="375" text-anchor="middle" font-size="17" text-decoration="underline">0.179</text>
+<text x="445.33" y="375" text-anchor="middle" font-size="17" font-weight="700">29.235</text>
+<text x="520.00" y="375" text-anchor="middle" font-size="17" font-weight="700">0.919</text>
+<text x="594.67" y="375" text-anchor="middle" font-size="17" font-weight="700">0.134</text>
+<text x="669.33" y="375" text-anchor="middle" font-size="17" font-weight="700">31.364</text>
+<text x="744.00" y="375" text-anchor="middle" font-size="17" font-weight="700">0.895</text>
+<text x="818.67" y="375" text-anchor="middle" font-size="17" font-weight="700">0.186</text>
+<text x="893.33" y="375" text-anchor="middle" font-size="17" font-weight="700">31.160</text>
+<text x="968.00" y="375" text-anchor="middle" font-size="17" font-weight="700">0.869</text>
+<text x="1042.67" y="375" text-anchor="middle" font-size="17" font-weight="700">0.249</text>
+<line x1="13.00" y1="355" x2="1080.00" y2="355" stroke="#000" stroke-width="0.9"/>
+<line x1="13.00" y1="389" x2="1080.00" y2="389" stroke="#000" stroke-width="1.7"/>
+</g>
+</svg>
